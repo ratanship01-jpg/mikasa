@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Sorry & I Love You</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 60px 40px;
+            max-width: 600px;
+            text-align: center;
+            animation: slideIn 0.8s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .heart {
+            font-size: 80px;
+            margin-bottom: 30px;
+            animation: beat 1.5s infinite;
+        }
+
+        @keyframes beat {
+            0%, 100% {
+                transform: scale(1);
+            }
+            25% {
+                transform: scale(1.1);
+            }
+            50% {
+                transform: scale(1);
+            }
+        }
+
+        h1 {
+            color: #764ba2;
+            font-size: 48px;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+
+        .sorry-section {
+            background: #ffe0e0;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+
+        .sorry-section p {
+            color: #d63031;
+            font-size: 20px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .love-section {
+            background: #e0f0ff;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+
+        .love-section h2 {
+            color: #0084ff;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .love-section p {
+            color: #003d99;
+            font-size: 18px;
+            line-height: 1.8;
+            font-style: italic;
+        }
+
+        .message-list {
+            text-align: left;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        .message-list li {
+            list-style: none;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(0, 132, 255, 0.2);
+            font-size: 16px;
+            color: #003d99;
+        }
+
+        .message-list li:before {
+            content: "💕 ";
+            margin-right: 10px;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 16px;
+            color: #667eea;
+            font-style: italic;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 40px 25px;
+            }
+
+            h1 {
+                font-size: 36px;
+            }
+
+            .heart {
+                font-size: 60px;
+            }
+
+            .love-section h2 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="heart">❤️</div>
+
+        <h1>I'm Sorry</h1>
+
+        <div class="sorry-section">
+            <p>I want to sincerely apologize for my mistakes.</p>
+            <p>I realize what I did wrong and I truly regret it.</p>
+            <p>You mean everything to me, and I'm sorry for hurting you.</p>
+        </div>
+
+        <div class="love-section">
+            <h2>How Much I Love You</h2>
+            <p>More words than can be written on any page.</p>
+
+            <ul class="message-list">
+                <li>More than the stars in the sky</li>
+                <li>More than the ocean is deep</li>
+                <li>More than words can ever express</li>
+                <li>Forever and always</li>
+                <li>With all my heart</li>
+                <li>Completely and unconditionally</li>
+            </ul>
+
+            <p style="margin-top: 25px;">You are my everything. My world is brighter because you're in it. I love you more than I ever thought possible.</p>
+        </div>
+
+        <div class="footer">
+            <p>💌 Forever yours 💌</p>
+        </div>
+    </div>
+</body>
+</html>
